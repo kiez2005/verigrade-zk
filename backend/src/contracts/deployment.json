@@ -1,0 +1,29 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "deployBlockNumber": 12443020,
+  "explorerBaseUrl": "https://sepolia.etherscan.io",
+  "deployedAt": "2026-12-30T12:56:49.470Z",
+  "addresses": {
+    "InstitutionRegistry": "0x8Abcda2d7418989262176cC47222167B738E3fda",
+    "EduForwarder": "0x2942f5a335091E7e2B94Ba8180FC0aBf562c9a22",
+    "Groth16Verifier": "0x09Ec15D27F711273F8d0385d531FD30EcC22Bf3d",
+    "GradeRegistry": "0xFd9f304753d4FC5431914e41A12BE06aFfBB27b5",
+    "GradeRegistryImplementation": "0x4f0eD7Ae513939ADD08b24F75F4DD8B6C4eE05F9",
+    "AcademicCredentialSBT": "0xf71d2a2c250b1B109D387F6DE59E0e69d5f3410D"
+  },
+  "institutions": {
+    "UIT": "0xb8312a824a0721def2f56dc4b7675899e0674270ab8d39c9e2129b2ae6753855",
+    "HUST": "0xedde9090558884b492069e26db019744b829df3a87ea6f0d600bfa98d34c5f14"
+  },
+  "demoAccounts": {
+    "ministryAdmin": "0x011b63B24AAE70DB4CE819751B39d593cF4E18cF",
+    "schoolAdmin": "0x011b63B24AAE70DB4CE819751B39d593cF4E18cF",
+    "dean": "0x4FDcC744F8d812552047758791bEc4288e966824",
+    "relayer": "0x011b63B24AAE70DB4CE819751B39d593cF4E18cF",
+    "gaslessLecturer": "0x71556C38F44e17EC21F355Bd18416155000BF5a6",
+    "gaslessLecturerPrivateKey": "0x0000000000000000000000000000000000000000000000000000000000001337",
+    "student1": "0xf5a962ac9561faee78F15BD8366cd23c0b76b7D6",
+    "student2": "0x93b31358F8990D8C02fbBE559457EcdE00c6D471"
+  }
+}

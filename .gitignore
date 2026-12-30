@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
+*.db
+*.db-journal
+contracts/cache/
+contracts/artifacts/
+contracts/typechain-types/
+contracts/.openzeppelin/unknown-*.json
+zk/build/*.ptau
+zk/build/gpa_threshold_0000.zkey
+zk/bin/circom.exe
+frontend/dist/
+backend/data/

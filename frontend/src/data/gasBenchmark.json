@@ -1,0 +1,43 @@
+{
+  "generatedAt": "2026-12-30T12:19:30.498Z",
+  "gradeAnchoring": [
+    {
+      "students": 10,
+      "naiveSingleGas": 910310,
+      "naiveBatchGas": 716961,
+      "merkleAnchorGas": 155728,
+      "savingsVsSinglePct": 82.89,
+      "savingsVsBatchPct": 78.28
+    },
+    {
+      "students": 50,
+      "naiveSingleGas": 4551550,
+      "naiveBatchGas": 3493078,
+      "merkleAnchorGas": 155740,
+      "savingsVsSinglePct": 96.58,
+      "savingsVsBatchPct": 95.54
+    },
+    {
+      "students": 100,
+      "naiveSingleGas": 9105488,
+      "naiveBatchGas": 6965284,
+      "merkleAnchorGas": 155740,
+      "savingsVsSinglePct": 98.29,
+      "savingsVsBatchPct": 97.76
+    }
+  ],
+  "revocation": [
+    {
+      "count": 50,
+      "naiveMappingGas": 1144402,
+      "bitmapGas": 177884,
+      "savingsPct": 84.46
+    },
+    {
+      "count": 100,
+      "naiveMappingGas": 2267102,
+      "bitmapGas": 282049,
+      "savingsPct": 87.56
+    }
+  ]
+}

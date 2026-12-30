@@ -1,0 +1,20 @@
+{
+  "name": "verigrade-zk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hệ thống Quản lý & Xác thực Điểm số Học tập trên Blockchain (ZK-SNARK, Merkle Tree, Gasless ERC-2771, Soulbound ERC-5192, UUPS Proxy)",
+  "scripts": {
+    "zk:build": "npm --prefix zk run build",
+    "contracts:compile": "npm --prefix contracts run compile",
+    "contracts:test": "npm --prefix contracts run test",
+    "contracts:benchmark": "npm --prefix contracts run benchmark",
+    "contracts:node": "npm --prefix contracts run node",
+    "contracts:deploy:local": "npm --prefix contracts run deploy:local",
+    "sepolia:check": "npm --prefix contracts run sepolia:check",
+    "sepolia:deploy": "npm --prefix contracts run deploy:sepolia",
+    "sepolia:verify": "npm --prefix contracts run verify:sepolia",
+    "backend:dev": "npm --prefix backend run dev",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build"
+  }
+}
